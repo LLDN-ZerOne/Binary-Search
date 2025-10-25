@@ -10,9 +10,10 @@ namespace Binary_Search
     {
         static void Main(string[] args)
         {
-            int[] x = { 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, };
-            int find = BinarySearch(x, 9);
-            Console.WriteLine(find);
+            int[] Array = { 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, };
+            int find = BinarySearch(Array, 9);
+            if(find==-1) Console.WriteLine("Your Number Not Found");
+            else Console.WriteLine("Number Found : "+find);
         }
         static int BinarySearch(int[] a,int x)
         {
